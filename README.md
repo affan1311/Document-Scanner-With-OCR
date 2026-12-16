@@ -3,6 +3,9 @@
 Offline scanner for printed English documents: page detection, 4-point perspective
 correction, shadow removal and OCR, from a photo or a live webcam.
 
+**Live demo:** https://document-scanner-with-ocr-gggvtrnj4vtztm3mqoqwyt.streamlit.app/
+(documents uploaded there are sent to Streamlit's servers)
+
 ## Setup (Windows)
 
 ```powershell
