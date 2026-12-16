@@ -19,7 +19,7 @@ EasyOCR downloads its model weights on first use; after that everything runs off
 | Task | Command |
 |---|---|
 | Web UI (Gradio) | `python app.py` |
-| Web UI (Streamlit) | `streamlit run streamlit_app.py` |
+| Web UI (Streamlit) | `streamlit run streamlit_app.py --server.address localhost` |
 | Live webcam window | `python webcam.py` |
 | Mark ground-truth corners | `python annotate.py dataset` |
 | Benchmark | `python evaluate.py dataset` |
@@ -33,6 +33,15 @@ EasyOCR downloads its model weights on first use; after that everything runs off
 3. **Enhancement**: illumination division for shadow removal, optional adaptive
    thresholding.
 4. **OCR**: Tesseract or EasyOCR.
+
+## Deploying on Streamlit Community Cloud
+
+1. Sign in at https://share.streamlit.io with GitHub.
+2. Create an app from this repository, branch `main`, main file `streamlit_app.py`.
+3. Under advanced settings choose Python 3.12, then deploy.
+
+`packages.txt` installs Tesseract on the server. EasyOCR needs much more memory and
+may crash on the free tier, so use Tesseract there.
 
 ## Collecting the dataset
 
@@ -49,6 +58,8 @@ EasyOCR downloads its model weights on first use; after that everything runs off
 
 ## Privacy
 
-Processing is local and the UI listens only on this computer. Scans are saved
+When run on your own computer, processing is local. In the hosted Streamlit app,
+documents are uploaded to Streamlit's servers, so do not use it for sensitive ones.
+Scans are saved
 unencrypted in `output/` (and the web UI keeps temporary copies), so delete them
 after handling sensitive documents. Do not commit real documents to GitHub.
