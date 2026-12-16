@@ -1,0 +1,10 @@
+opencv-python
+numpy
+torch
+torchvision
+easyocr
+pytesseract
+gradio
+streamlit
+matplotlib
+pillow

@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+output/
+results*/
+sample_data/
+# Personal documents must not be pushed to a public repository
+dataset/
